@@ -1,0 +1,16 @@
+# Python / 环境
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+
+# 官方原始数据（需自行下载）
+downloads/
+*.incomplete
+
+# 特征缓存（评审复现可自行提取）
+outputs/features/*.npz
+
+# （模型权重 / 评估 JSON / 图表 保留提交）

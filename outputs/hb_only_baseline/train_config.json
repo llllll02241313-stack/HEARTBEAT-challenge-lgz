@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "val_ratio": 0.1,
+  "device": "cuda",
+  "best_epoch": 6,
+  "best_val_acc": 0.735,
+  "train_size": 7200,
+  "val_size": 800,
+  "cls_weight": null,
+  "label_smoothing": 0.1,
+  "weighted": false
+}
