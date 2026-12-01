@@ -13,7 +13,7 @@
 | C | CONTINUE | 继续说话 |
 | D | YIELD | 让出话语权 |
 
-评测指标：Top-1 Accuracy（官方 dev 集 1,000 条，其中 HEARTBEAT 纯净子集 500 条）
+评测指标：Top-1 Accuracy（官方 dev 集纯净 HEARTBEAT 子集 500 条）
 
 ## 官方资源
 
@@ -23,22 +23,33 @@
 ## 环境配置
 
 ```bash
+# Windows PowerShell
 cd HEARTBEAT_challenge_baseline
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# Linux/Mac: source .venv/bin/activate
+.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
 ## 数据获取
 
+原始数据来自官方 Baseline 仓库（Parquet 格式）。两种方式获取：
+
+**方式一：用官方仓库脚本（需要 bash，推荐 Linux/Mac/WSL）**
 ```bash
-# 官方脚本（仓库自带），导出 Parquet 格式
 bash data.sh --track 1 --task 1 --split dev  --format parquet --output-dir downloads/track1/task1
 bash data.sh --track 1 --task 1 --split train --format parquet --output-dir downloads/track1/task1
 ```
 
-下载后目录结构：
+**方式二：直接 git clone 官方仓库后跑 data.sh（Windows 推荐）**
+```bash
+git clone https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline.git 官方仓库
+cd 官方仓库
+# Windows 用户可以用 Git Bash 或 WSL 执行：
+bash data.sh --track 1 --task 1 --split dev  --format parquet --output-dir ..\downloads\track1\task1
+bash data.sh --track 1 --task 1 --split train --format parquet --output-dir ..\downloads\track1\task1
+```
+
+下载后目录结构（必须跟 config.py 里 PARQUET_DIR 对得上）：
 ```
 downloads/track1/task1/export/parquet/track1/task1/
 ├── dev/00000/data.parquet
@@ -47,47 +58,49 @@ downloads/track1/task1/export/parquet/track1/task1/
 
 ## 完整运行流程
 
+所有脚本从项目根目录运行，`-m baseline.xxx` 会自动找到 `src/baseline/`。
+
 ### Step 1 — 特征提取
 
 ```bash
-cd HEARTBEAT_challenge_baseline
-# 从项目根目录运行，-m baseline.xxx 会自动用 src/ 路径
+# 冠军模型：last 截断 + HEARTBEAT 纯净子集（dev 500 + train 8000）
+# 输出：outputs/features/dev_hb_only.npz + train_hb_only.npz
 python -m baseline.extract_hb_only
 ```
 
-这会做三件事：
-1. 读 parquet 里的 FLAC 字节 → 解码 → 重采样到 16 kHz
-2. 只保留 prompt 同时含 "WAIT" 和 "RESPOND" 的样本（HEARTBEAT 纯净子集）
-3. 计算 log-Mel 频谱（64 mels × 1280 frames ≈ 12.8 s，截断策略 last = 取最后 12.8s）
-4. 缓存到 `outputs/features/`（dev 500 条 + train 8000 条）
-
 可选参数：
 ```bash
-python -m baseline.extract_hb_only --strat center    # 居中截断
-python -m baseline.extract_hb_only --strat first    # 前部截断
-python -m baseline.extract_hb_only --no-heartbeat   # 不做 HEARTBEAT 过滤（全 1000 dev / 18000 train）
+python -m baseline.extract_hb_only --strat center           # 居中截断（消融用）
+python -m baseline.extract_hb_only --strat first            # 前部截断（消融用）
+python -m baseline.extract_hb_only --strat center --prefix hb_center   # 自定义输出前缀
+python -m baseline.extract_hb_only --no-heartbeat           # 完整 1000 dev / 18000 train（不做 HEARTBEAT 过滤）
 ```
 
 ### Step 2 — 训练
 
+**冠军模型（复现 70.2%）：**
 ```bash
-# 冠军模型：类别加权 + sqrt 逆频次
-python -m baseline.train --output-dir outputs/hb_only_weighted --class-weight sqrt
-
-# 基线模型：无加权 + last 截断
-python -m baseline.train --output-dir outputs/hb_only_baseline
-
-# 截断消融：取前 12.8s
-python -m baseline.train --output-dir outputs/hb_first --train-cache outputs/features/train_hb_first.npz --dev-cache outputs/features/dev_hb_first.npz --class-weight sqrt
-
-# 时间窗消融：20.5s（time_frames=2048）
-python -m baseline.train --output-dir outputs/hb_TF2048 --train-cache outputs/features/train_hb_only_TF2048.npz --dev-cache outputs/features/dev_hb_only_TF2048.npz --class-weight sqrt
+# --weighted = 启用 sqrt inverse-frequency 类别加权
+# --cache-prefix = 读取 outputs/features/train_hb_only.npz
+python -m baseline.train --output-dir outputs/hb_only_weighted --weighted --cache-prefix train_hb_only
 ```
 
-训练日志会自动保存到 `outputs/<exp_name>/history.json`，最优权重到 `best.pt`。
+**其他实验：**
+```bash
+# 基线：无加权
+python -m baseline.train --output-dir outputs/hb_only_baseline --cache-prefix train_hb_only
+
+# 截断消融：center
+python -m baseline.train --output-dir outputs/hb_center --weighted --cache-prefix train_hb_center
+
+# 截断消融：first
+python -m baseline.train --output-dir outputs/hb_first --weighted --cache-prefix train_hb_first
+```
+
+训练日志自动保存到 `outputs/<exp_name>/history.json`，最优权重到 `best.pt`。
 
 固定超参（见 `src/baseline/config.py`）：
-- seed = 42
+- seed = 42（所有脚本固定）
 - AdamW lr = 3e-4, weight_decay = 1e-4
 - batch_size = 64
 - epochs = 30, early_stop = 6
@@ -97,12 +110,29 @@ python -m baseline.train --output-dir outputs/hb_TF2048 --train-cache outputs/fe
 ### Step 3 — dev 评估
 
 ```bash
-python -m baseline.eval --model-path outputs/hb_only_weighted/best.pt --dev-cache outputs/features/dev_hb_only.npz
+# 评估冠军模型
+# --ckpt-dir = 指定 checkpoint 目录（会找里面的 best.pt）
+# --cache-prefix = 读 outputs/features/dev_hb_only.npz
+python -m baseline.eval --ckpt-dir outputs/hb_only_weighted --cache-prefix dev_hb_only
 ```
 
 输出：
 - `outputs/hb_only_weighted/dev_eval.json`（Top-1、每类 recall、混淆矩阵）
-- `outputs/hb_only_weighted/dev_predictions.json`（逐样本预测结果，可直接提交排行榜）
+- `outputs/hb_only_weighted/dev_predictions.json`（逐样本预测，可提交排行榜）
+
+### 快速复现（冠军模型三步走）
+
+```bash
+cd HEARTBEAT_challenge_baseline
+# 确保 downloads/track1/task1/export/parquet/track1/task1/ 下有 dev + train parquet
+
+python -m baseline.extract_hb_only                            # Step 1: 特征提取（约 30 min CPU）
+python -m baseline.train --output-dir outputs/hb_only_weighted --weighted --cache-prefix train_hb_only   # Step 2: 训练（约 10 min GPU / 30 min CPU）
+python -m baseline.eval --ckpt-dir outputs/hb_only_weighted --cache-prefix dev_hb_only                    # Step 3: 评估（秒级）
+
+# 查看结果：
+type outputs\hb_only_weighted\dev_eval.json
+```
 
 ## 我们的结果
 
@@ -125,23 +155,22 @@ python -m baseline.eval --model-path outputs/hb_only_weighted/best.pt --dev-cach
 
 ```
 HEARTBEAT_challenge_baseline-main/
-├── src/baseline/                    # 我们的代码
+├── src/baseline/
 │   ├── config.py                    # 全局超参数（路径/特征/训练/模型）
 │   ├── extract.py                   # 底层特征工具（parquet→解码→log-Mel）
-│   ├── extract_hb_only.py           # 入口：HEARTBEAT 过滤 + 特征缓存
+│   ├── extract_hb_only.py           # 入口：HEARTBEAT 过滤 + 特征缓存（支持 --strat / --prefix）
 │   ├── model.py                     # AudioCNN（4 层卷积 + GAP + MLP，493K params）
-│   ├── train.py                     # 训练入口（固定 seed、CosAnneal、label_smooth）
-│   ├── eval.py                      # dev 评估 + JSON 预测导出
-│   └── ablation_trunc.py            # 截断消融批量运行脚本
+│   ├── train.py                     # 训练入口（固定 seed、CosAnneal、label_smooth、--weighted --cache-prefix）
+│   ├── eval.py                      # dev 评估 + JSON 预测导出（--ckpt-dir --cache-prefix）
+│   └── ablation_trunc.py            # 截断消融批量运行（额外生成 train_last/dev_last 等）
 ├── outputs/
-│   ├── hb_only_weighted/            # 冠军模型 best.pt + dev_eval.json + dev_predictions.json
+│   ├── hb_only_weighted/            # 冠军 best.pt + dev_eval.json + dev_predictions.json + history.json
 │   ├── hb_only_baseline/            # 基线
 │   ├── hb_center/ hb_first/ hb_TF2048/  # 消融
-│   ├── features/                    # 16 个 .npz 特征缓存（评审复现可复用）
-│   └── figures/                     # 6 张 PNG 图表（报告/PPT 引用）
+│   ├── figures/                     # 6 张 PNG 图表
+│   └── features/                    # .npz 特征缓存（可复现可跳过，gitignore 忽略）
 ├── requirements.txt
-├── README.md（本文件）
-└── （交付物：在 D:\具身大作业\交付物\ 子目录下）
+└── README.md
 ```
 
 ## 模型结构
@@ -158,17 +187,17 @@ AudioCNN:
 参数量：493K
 ```
 
-## 提交物清单
+## 提交物清单（考核方案第六节）
 
-- 代码：`src/baseline/` + 本 README
-- 模型：`outputs/hb_only_weighted/best.pt`（冠军，70.2%）
-- 特征缓存：`outputs/features/*.npz`（评审复现特征提取可跳过）
-- 报告：`D:\具身大作业\交付物\HEARTBEAT_大作业报告.docx`
-- PPT：`D:\具身大作业\交付物\HEARTBEAT_大作业汇报.pptx`
+| 要求 | 位置 |
+|---|---|
+| 1. 代码（数据获取命令 + 训练/评估脚本 + requirements + 固定种子 + 运行命令） | GitHub 仓库（当前仓库） |
+| 2. 模型检查点 | `outputs/hb_only_weighted/best.pt` |
+| 3. 报告（4–6 页） | `交付物/HEARTBEAT_大作业报告.docx` |
+| 4. 汇报 PPT | `交付物/HEARTBEAT_大作业汇报.pptx` |
 
 ## 已知局限
 
 - 纯 CNN + log-Mel，未用预训练音频编码器
 - 离线设定（完整前缀后决策），未适配 Online 流式
 - HEARTBEAT 过滤只按 prompt 模板判断，未考虑数据质量
-```

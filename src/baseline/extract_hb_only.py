@@ -58,15 +58,31 @@ def process_split(split_name: str, strat: str = "last", only_heartbeat: bool = T
 
 
 def main() -> None:
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strat", default="last", choices=["last", "center", "first"],
+                        help="截断策略：last=取最后N秒, center=居中, first=取前N秒")
+    parser.add_argument("--no-heartbeat", action="store_true",
+                        help="不过滤 MULTICHOICE，用完整 1000 dev / 18000 train")
+    parser.add_argument("--prefix", default=None,
+                        help="输出文件前缀，默认根据 strat+only_heartbeat 自动生成")
+    args = parser.parse_args()
+
+    strat = args.strat
+    only_hb = not args.no_heartbeat
+    prefix = args.prefix if args.prefix else ("hb_only" if only_hb else "full")
+
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
+    print(f"📌 strat={strat}  only_heartbeat={only_hb}  prefix={prefix}")
+
     for split in ["dev", "train"]:
-        out = CACHE_DIR / f"{split}_hb_only.npz"
+        out = CACHE_DIR / f"{split}_{prefix}.npz"
         if out.exists():
-            print(f"⏭  {out.name} 已存在")
+            print(f"⏭  {out.name} 已存在，跳过")
             continue
         t0 = time.time()
-        data = process_split(split, "last", only_heartbeat=True)
+        data = process_split(split, strat=strat, only_heartbeat=only_hb)
         np.savez_compressed(out, **data)
         dt = time.time() - t0
         labels, counts = np.unique(data["labels"], return_counts=True)
