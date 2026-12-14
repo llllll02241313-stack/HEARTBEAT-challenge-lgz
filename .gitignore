@@ -9,8 +9,57 @@ __pycache__/
 # 官方原始数据（需自行下载）
 downloads/
 *.incomplete
+aria2.zip
+aria2/
 
 # 特征缓存（评审复现可自行提取）
 outputs/features/*.npz
+outputs/features/*.npy
 
-# （模型权重 / 评估 JSON / 图表 保留提交）
+# 所有训练中间产物（太大不提交）
+outputs/_probs_*/
+outputs/*.pt
+outputs/*.pth
+outputs/*.npy
+outputs/*.npz
+outputs/_wavlm_*
+outputs/_fusion_best.pt
+
+# 旧实验目录
+outputs/champ_*/
+outputs/compare_*/
+outputs/final_*/
+outputs/improved_*/
+outputs/ensemble_*/
+outputs/hb_wavlm/
+outputs/raw_audio/
+outputs/text_*/
+outputs/mc_*/
+outputs/asr*/
+outputs/_probs85/
+outputs/full18k_weighted/
+outputs/_FINAL_best/
+outputs/_FINAL_current_best/
+outputs/_FINAL_full1280pR50/
+outputs/_FINAL_trick3/
+outputs/_FINAL_wavlm_bilstm/
+
+# 只保留 outputs/_FINAL_85/*.json 提交
+outputs/_FINAL_85/*.npz
+outputs/_FINAL_85/*.npy
+
+# 旧 .docx/.pptx (已删除)
+HEARTBEAT_报告.docx
+HEARTBEAT_汇报.pptx
+
+# 模型权重下载缓存
+models/SenseVoiceSmall/
+models/whisper-small/
+models/chinese-roberta-wwm-ext/
+models/wavlm-base/
+
+# 顶层临时文件
+_official/
+data.py
+download_data.py
+eval_full_dev.py

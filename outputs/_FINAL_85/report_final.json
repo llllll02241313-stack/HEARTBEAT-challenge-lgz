@@ -1,0 +1,14 @@
+{
+  "original_top1": 0.84,
+  "final_top1": 0.846,
+  "delta_pp": 0.6000000000000005,
+  "results": {
+    "Trick 3 baseline": 0.846,
+    "Isotonic + thresh": 0.846,
+    "Per-class isotonic": 0.846,
+    "Isotonic+T+WR+CY": 0.846,
+    "\u539f\u59cb": 0.84,
+    "Isotonic WR only": 0.83
+  },
+  "k_models": 8
+}

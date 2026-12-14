@@ -1,0 +1,5002 @@
+[
+  {
+    "sample_id": "00002",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00003",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00005",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00006",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00009",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00012",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00015",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00021",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00022",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00026",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00029",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00035",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00037",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00038",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00041",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00043",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00044",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00045",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00046",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00050",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00052",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00053",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00054",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00055",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00059",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00062",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00063",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00065",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00066",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00069",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00073",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00079",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00080",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00081",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00082",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00083",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00085",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00087",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00088",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00089",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00090",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00093",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00095",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00096",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00098",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00099",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00101",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00102",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00105",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00108",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00110",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00112",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00116",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00117",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00118",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00119",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00123",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00126",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00130",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00132",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00133",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00136",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00138",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00139",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00140",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00141",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00142",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00143",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00147",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00148",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00152",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00154",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00155",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00158",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00160",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00161",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00162",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00163",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00165",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00167",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00168",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00170",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00171",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00172",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00173",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00174",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00176",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00178",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00180",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00190",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00192",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00194",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00195",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00196",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00198",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00199",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00202",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00203",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00204",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00205",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00206",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00208",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00211",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00214",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00217",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00219",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00220",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00223",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00224",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00225",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00226",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00228",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00229",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00232",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00234",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00235",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00236",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00240",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00245",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00247",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00248",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00253",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00254",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00255",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00256",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00261",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00262",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00264",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00266",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00269",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00272",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00273",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00274",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00276",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00278",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00280",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00284",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00285",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00286",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00287",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00288",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00290",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00291",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00293",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00297",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00298",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00302",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00306",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00307",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00308",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00309",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00311",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00313",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00321",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00324",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00329",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00331",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00333",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00334",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00336",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00339",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00341",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00342",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00343",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00344",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00346",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00350",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00352",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00353",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00354",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00356",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00361",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00362",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00364",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00368",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00370",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00371",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00372",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00375",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00377",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00382",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00383",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00384",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00385",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00386",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00389",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00392",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00397",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00399",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00400",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00401",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00402",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00403",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00404",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00406",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00407",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00411",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00412",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00415",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00417",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00418",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00419",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00420",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00421",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00422",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00423",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00426",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00428",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00429",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00430",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00432",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00433",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00434",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00435",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00438",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00439",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00440",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00441",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00442",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00443",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00444",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00445",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00446",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00447",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00448",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00450",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00452",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00454",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00455",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00456",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00457",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00458",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00459",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00462",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00465",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00469",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00471",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00473",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00475",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00477",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00478",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00481",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00484",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00485",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00489",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00491",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00495",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00498",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00500",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00503",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00504",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00505",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00506",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00507",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00509",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00512",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00514",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00516",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00518",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00519",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00523",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00524",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00525",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00526",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00528",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00531",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00536",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00537",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00542",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00545",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00546",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00551",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00553",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00556",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00557",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00559",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00560",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00561",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00564",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00566",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00568",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00569",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00571",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00572",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00581",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00582",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00584",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00585",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00588",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00589",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00590",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00591",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00595",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00596",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00600",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00601",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00606",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00607",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00610",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00611",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00612",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00613",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00614",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00615",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00616",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00618",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00619",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00621",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00622",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00623",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00627",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00628",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00629",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00630",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00631",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00634",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00636",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00640",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00641",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00644",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00645",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00646",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00647",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00652",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00656",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00659",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00661",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00662",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00664",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00668",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00669",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00671",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00672",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00674",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00684",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00686",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00687",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00688",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00691",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00693",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00695",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00696",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00697",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00698",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00699",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00700",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00703",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00704",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00706",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00708",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00709",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00710",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00712",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00714",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00715",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00716",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00719",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00720",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00722",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00723",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00724",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00725",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00730",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00731",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00733",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00734",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00735",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00736",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00738",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00739",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00743",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00744",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00745",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00746",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00748",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00750",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00751",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00754",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00759",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00762",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00763",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00764",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00768",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00769",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00770",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00771",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00774",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00775",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00777",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00779",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00781",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00782",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00787",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00788",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00789",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00790",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00792",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00793",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00795",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00796",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00798",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00799",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00802",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00805",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00807",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00809",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00811",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00812",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00813",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00815",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00817",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00820",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00821",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00822",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00825",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00827",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00829",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00830",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00831",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00833",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00835",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00838",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00840",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00844",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00845",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00850",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00854",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00855",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00856",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00859",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00860",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00862",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00863",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00864",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00865",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00866",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00867",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00868",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00869",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00875",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00876",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00877",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00879",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00880",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00885",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00890",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00891",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00894",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00895",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00896",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00898",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00901",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00902",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00904",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00905",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00907",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00908",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00909",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00911",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00912",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00915",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00916",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00918",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00921",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00922",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00925",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00928",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00929",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00930",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00931",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00935",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00936",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00938",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00939",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00941",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00945",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00949",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00950",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00951",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00952",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00953",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00957",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00960",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00966",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00967",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00970",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00972",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00973",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00974",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00975",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00978",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00980",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00983",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00984",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00986",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00987",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00989",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00990",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00994",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00997",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00001",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00004",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00007",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00008",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00010",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00011",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00013",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00014",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00016",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00017",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00018",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00019",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00020",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00023",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00024",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00025",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00027",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00028",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00030",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00031",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00032",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00033",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00034",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00036",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00039",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00040",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00042",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00047",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00048",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00049",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00051",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00056",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00057",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00058",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00060",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00061",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00064",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00067",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00068",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00070",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00071",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00072",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00074",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00075",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00076",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00077",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00078",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00084",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00086",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00091",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00092",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00094",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00097",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00100",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00103",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00104",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00106",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00107",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00109",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00111",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00113",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00114",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00115",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00120",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00121",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00122",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00124",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00125",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00127",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00128",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00129",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00131",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00134",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00135",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00137",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00144",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00145",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00146",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00149",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00150",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00151",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00153",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00156",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00157",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00159",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00164",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00166",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00169",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00175",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00177",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00179",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00181",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00182",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00183",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00184",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00185",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00186",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00187",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00188",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00189",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00191",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00193",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00197",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00200",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00201",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00207",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00209",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00210",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00212",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00213",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00215",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00216",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00218",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00221",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00222",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00227",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00230",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00231",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00233",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00237",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00238",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00239",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00241",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00242",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00243",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00244",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00246",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00249",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00250",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00251",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00252",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00257",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00258",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00259",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00260",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00263",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00265",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00267",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00268",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00270",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00271",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00275",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00277",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00279",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00281",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00282",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00283",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00289",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00292",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00294",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00295",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00296",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00299",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00300",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00301",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00303",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00304",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00305",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00310",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00312",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00314",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00315",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00316",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00317",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00318",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00319",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00320",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00322",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00323",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00325",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00326",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00327",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00328",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00330",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00332",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00335",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00337",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00338",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00340",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00345",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00347",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00348",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00349",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00351",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00355",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00357",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00358",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00359",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00360",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00363",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00365",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00366",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00367",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00369",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00373",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00374",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00376",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00378",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00379",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00380",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00381",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00387",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00388",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00390",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00391",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00393",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00394",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00395",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00396",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00398",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00405",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00408",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00409",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00410",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00413",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00414",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00416",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00424",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00425",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00427",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00431",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00436",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00437",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00449",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00451",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00453",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00460",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00461",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00463",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00464",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00466",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00467",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00468",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00470",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00472",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00474",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00476",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00479",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00480",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00482",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00483",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00486",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00487",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00488",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00490",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00492",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00493",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00494",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00496",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00497",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00499",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00501",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00502",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00508",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00510",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00511",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00513",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00515",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00517",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00520",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00521",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00522",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00527",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00529",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00530",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00532",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00533",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00534",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00535",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00538",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00539",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00540",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00541",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00543",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00544",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00547",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00548",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00549",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00550",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00552",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00554",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00555",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00558",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00562",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00563",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00565",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00567",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00570",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00573",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00574",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00575",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00576",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00577",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00578",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00579",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00580",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00583",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00586",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00587",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00592",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00593",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00594",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00597",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00598",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00599",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00602",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00603",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00604",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00605",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00608",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00609",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00617",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00620",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00624",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00625",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00626",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00632",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00633",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00635",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00637",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00638",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00639",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00642",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00643",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00648",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00649",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00650",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00651",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00653",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00654",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00655",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00657",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00658",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00660",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00663",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00665",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00666",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00667",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00670",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00673",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00675",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00676",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00677",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00678",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00679",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00680",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00681",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00682",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00683",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00685",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00689",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00690",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00692",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00694",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00701",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00702",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00705",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00707",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00711",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00713",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00717",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00718",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00721",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00726",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00727",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00728",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00729",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00732",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00737",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00740",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00741",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00742",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00747",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00749",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00752",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00753",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00755",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00756",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00757",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00758",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00760",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00761",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00765",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00766",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00767",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00772",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00773",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00776",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00778",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00780",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00783",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00784",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00785",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00786",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00791",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00794",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00797",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00800",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00801",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00803",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00804",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00806",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00808",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00810",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00814",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00816",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00818",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00819",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00823",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00824",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00826",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00828",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00832",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00834",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00836",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00837",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00839",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00841",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00842",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00843",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00846",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00847",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00848",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00849",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00851",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00852",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00853",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00857",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00858",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00861",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00870",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00871",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00872",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00873",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00874",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00878",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00881",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00882",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00883",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00884",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00886",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00887",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00888",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00889",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00892",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00893",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00897",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00899",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00900",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00903",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00906",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00910",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00913",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00914",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00917",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00919",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00920",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00923",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00924",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00926",
+    "ground_truth": "A",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00927",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00932",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00933",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00934",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00937",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00940",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00942",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00943",
+    "ground_truth": "C",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00944",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00946",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00947",
+    "ground_truth": "A",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00948",
+    "ground_truth": "D",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00954",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00955",
+    "ground_truth": "C",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00956",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00958",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00959",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00961",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00962",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00963",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00964",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00965",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00968",
+    "ground_truth": "D",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00969",
+    "ground_truth": "D",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00971",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00976",
+    "ground_truth": "B",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00977",
+    "ground_truth": "A",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00979",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00981",
+    "ground_truth": "D",
+    "predicted": "A"
+  },
+  {
+    "sample_id": "00982",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00985",
+    "ground_truth": "A",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00988",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00991",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00992",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00993",
+    "ground_truth": "C",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00995",
+    "ground_truth": "B",
+    "predicted": "C"
+  },
+  {
+    "sample_id": "00996",
+    "ground_truth": "B",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "00998",
+    "ground_truth": "B",
+    "predicted": "B"
+  },
+  {
+    "sample_id": "00999",
+    "ground_truth": "C",
+    "predicted": "D"
+  },
+  {
+    "sample_id": "01000",
+    "ground_truth": "C",
+    "predicted": "A"
+  }
+]

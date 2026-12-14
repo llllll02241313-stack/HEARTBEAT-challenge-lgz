@@ -1,0 +1,54 @@
+{
+  "original_top1": 0.84,
+  "final_top1": 0.846,
+  "delta_pp": 0.6000000000000005,
+  "T": 1.6,
+  "wr_thresh": 0.44,
+  "cy_thresh": 0.5,
+  "total_errors": 95,
+  "wait_resp_errors": 44,
+  "yield_cont_errors": 51,
+  "k_models": 8,
+  "models": [
+    "_probs_pr34_mix0.2/pR34_mix0.2_2025",
+    "_probs_mild/mild_123",
+    "_probs_full1280/full1280_42",
+    "_probs_pretrained/Res18Mixup_42",
+    "_probs_tf2048_pr34/tf2048_pR34_mix0.2_77",
+    "_probs_mild/mild_7",
+    "_probs_pr34_mix0.2/pR34_mix0.2_2024",
+    "_probs_res18_no/res18_no_100"
+  ],
+  "confusion_matrix": [
+    [
+      138,
+      28,
+      0,
+      0
+    ],
+    [
+      16,
+      176,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      51,
+      5
+    ],
+    [
+      0,
+      0,
+      46,
+      40
+    ]
+  ],
+  "per_class_recall": {
+    "0": 0.8313253012048193,
+    "1": 0.9166666666666666,
+    "2": 0.9107142857142857,
+    "3": 0.46511627906976744
+  }
+}

@@ -45,6 +45,35 @@ def accuracy(logits: torch.Tensor, labels: torch.Tensor) -> float:
     return (pred == labels).float().mean().item()
 
 
+class FocalLoss(torch.nn.Module):
+    """Focal Loss — 解决 D 类别不平衡。"""
+    def __init__(self, alpha=None, gamma: float = 2.0):
+        super().__init__()
+        self.gamma = gamma
+        self.alpha = None
+        if alpha is not None:
+            self.alpha = torch.tensor(alpha, dtype=torch.float32)
+
+    def forward(self, logits: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
+        ce = F.cross_entropy(logits, targets, reduction='none')
+        pt = torch.exp(-ce)
+        fl = ((1 - pt) ** self.gamma) * ce
+        if self.alpha is not None:
+            fl = self.alpha.to(logits.device)[targets] * fl
+        return fl.mean()
+
+
+def mixup_data(x: torch.Tensor, y: torch.Tensor, alpha: float = 0.4):
+    """Mixup 数据增强。"""
+    if alpha <= 0:
+        return x, y, x, y, 1.0
+    lam = np.random.beta(alpha, alpha)
+    batch_size = x.size(0)
+    index = torch.randperm(batch_size, device=x.device)
+    mixed_x = lam * x + (1 - lam) * x[index]
+    return mixed_x, y, y[index], lam
+
+
 def specaugment(x: torch.Tensor, freq_mask_param: int = 15, time_mask_param: int = 35,
                 n_masks: int = 2, p: float = 1.0) -> torch.Tensor:
     """SpecAugment：time masking + frequency masking，只在 train_one_epoch 里训练阶段使用。
@@ -72,18 +101,27 @@ def specaugment(x: torch.Tensor, freq_mask_param: int = 15, time_mask_param: int
 
 
 def train_one_epoch(model, loader, opt, sched, dev, label_smoothing: float,
-                    cls_weight: torch.Tensor | None = None, use_specaug: bool = False):
+                    cls_weight: torch.Tensor | None = None, use_specaug: bool = False,
+                    mixup_alpha: float = 0.0, use_focal: bool = False):
     model.train()
     total_loss, total_acc, steps = 0.0, 0.0, 0
+    focal = FocalLoss(alpha=cls_weight.cpu().tolist() if cls_weight is not None else None, gamma=2.0)
     for Xb, yb in loader:
         Xb, yb = Xb.to(dev, non_blocking=True), yb.to(dev, non_blocking=True)
         if use_specaug:
             Xb = specaugment(Xb)
+        if mixup_alpha > 0:
+            Xb, y_orig, y_perm, lam = mixup_data(Xb, yb, mixup_alpha)
 
         opt.zero_grad(set_to_none=True)
         logits = model(Xb)
 
-        if label_smoothing > 0:
+        if use_focal:
+            if mixup_alpha > 0:
+                loss = lam * focal(logits, y_orig) + (1 - lam) * focal(logits, y_perm)
+            else:
+                loss = focal(logits, yb)
+        elif label_smoothing > 0:
             log_probs = F.log_softmax(logits, dim=1)
             n_cls = log_probs.size(1)
             with torch.no_grad():
@@ -100,7 +138,8 @@ def train_one_epoch(model, loader, opt, sched, dev, label_smoothing: float,
         torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
         opt.step()
         total_loss += loss.item()
-        total_acc += accuracy(logits, yb)
+        # mixup 用原始 yb 算 acc（lam 可能很低）
+        total_acc += accuracy(logits, yb) if mixup_alpha <= 0 else accuracy(logits, y_orig)
         steps += 1
     if sched is not None:
         sched.step()
@@ -149,6 +188,8 @@ def main() -> None:
     parser.add_argument("--label-smoothing", type=float, default=TRAIN.label_smoothing)
     parser.add_argument("--weighted", action="store_true", help="启用 inverse-frequency 类别权重")
     parser.add_argument("--specaug", action="store_true", help="启用 SpecAugment (freq+time masking)")
+    parser.add_argument("--mixup", type=float, default=0.0, help="Mixup alpha, 0 表示关闭")
+    parser.add_argument("--focal", action="store_true", help="使用 Focal Loss (gamma=2.0) 替代 CE")
     parser.add_argument("--early-stop", type=int, default=TRAIN.early_stop_patience,
                         help="early stop patience")
     parser.add_argument("--cache-prefix", default=None,
@@ -170,8 +211,7 @@ def main() -> None:
     train_cache = CACHE_DIR / (f"{args.cache_prefix}.npz" if args.cache_prefix else "train.npz")
     data = load_cache(train_cache)
     X, y = data["X"], data["y"]
-    if X.dtype != np.float32:
-        X = X.astype(np.float32)   # 自动 cast float16→float32
+    # 不强制 cast float32，保持 npz 原始 dtype (float16 → GPU 上自动转 float32)
     print(f"  src = {train_cache.name}")
     print(f"  X={X.shape} dtype={X.dtype}  y={y.shape}")
 
@@ -194,16 +234,21 @@ def main() -> None:
         cls_weight = None
         print("⚖️  无类别加权")
 
-    # ── DataLoader（Subset 不复制数组，内存友好）
+    # ── DataLoader（Subset 不复制数组，内存友好；float16→float32 在 batch 里做）
+    def collate(batch):
+        xs, ys = zip(*batch)
+        xs = torch.stack([x.float() if x.dtype == torch.float16 else x for x in xs])
+        ys = torch.stack(ys)
+        return xs, ys
     ds = TensorDataset(torch.from_numpy(X), torch.from_numpy(y))
     train_loader = DataLoader(
         Subset(ds, tr_idx.tolist()),
-        batch_size=args.batch_size, shuffle=True,
+        batch_size=args.batch_size, shuffle=True, collate_fn=collate,
         num_workers=args.num_workers, pin_memory=(dev == "cuda"),
     )
     val_loader = DataLoader(
         Subset(ds, va_idx.tolist()),
-        batch_size=args.batch_size, shuffle=False,
+        batch_size=args.batch_size, shuffle=False, collate_fn=collate,
         num_workers=args.num_workers, pin_memory=(dev == "cuda"),
     )
 
@@ -229,6 +274,7 @@ def main() -> None:
         tr_loss, tr_acc = train_one_epoch(
             model, train_loader, opt, sched, dev, args.label_smoothing,
             cls_weight=cls_weight, use_specaug=args.specaug,
+            mixup_alpha=args.mixup, use_focal=args.focal,
         )
         val = evaluate(model, val_loader, dev)
         ep_sec = time.time() - t0
