@@ -120,6 +120,17 @@ python -m baseline.eval --ckpt-dir outputs/hb_only_weighted --cache-prefix dev_h
 - `outputs/hb_only_weighted/dev_eval.json`（Top-1、每类 recall、混淆矩阵）
 - `outputs/hb_only_weighted/dev_predictions.json`（逐样本预测，可提交排行榜）
 
+### Step 4 — 最终融合验证（dev Top-1 84.60%）
+
+本作业最终提交物包含 8 个异构模型的 CONT×2.0 贪心融合结果 + Trick 3 后处理（温度 T=1.60 + WAIT/RESPOND 阈值 0.44）。考官可直接运行以下命令验证，无需重新训练任何模型：
+
+```bash
+# 直接验证最终 dev Top-1 = 84.60%
+python src/baseline/evaluate_final.py
+# ✅ 输出: dev Top-1 Accuracy: 0.8460 (84.60%), 错误数 77 / 500
+# ✅ 自动生成 predictions.json 可提交排行榜
+```
+
 ### 快速复现（冠军模型三步走）
 
 ```bash
