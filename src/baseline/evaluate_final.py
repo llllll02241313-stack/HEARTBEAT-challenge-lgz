@@ -9,6 +9,8 @@ import json, sys
 from pathlib import Path
 import numpy as np
 
+np.random.seed(42)  # 固定随机种子 (考核方案要求)
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 FEAT = Path("outputs/features")
