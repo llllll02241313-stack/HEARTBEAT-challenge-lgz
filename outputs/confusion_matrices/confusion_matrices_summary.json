@@ -1,0 +1,178 @@
+{
+  "课程任务": {
+    "路线": "AudioCNN + 8模型融合 + Trick3后处理",
+    "数据": "dev 500 条 纯净 HB",
+    "top1": 0.846,
+    "错误数": 77,
+    "错误构成": "WAIT↔RESPOND 混淆44条 + YIELD↔CONTINUE 混淆33条",
+    "run_command": "python src/baseline/evaluate_final.py",
+    "confusion": [
+      [
+        138,
+        28,
+        0,
+        0
+      ],
+      [
+        16,
+        176,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        47,
+        9
+      ],
+      [
+        0,
+        0,
+        24,
+        62
+      ]
+    ],
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "label_names": [
+      "WAIT 等待",
+      "RESPOND 回应",
+      "CONTINUE 继续",
+      "YIELD 让出"
+    ],
+    "recalls_per_class": [
+      0.8313253012048193,
+      0.9166666666666666,
+      0.8392857142857143,
+      0.7209302325581395
+    ]
+  },
+  "官方全量任务": {
+    "路线": "Realtime-Venus-Audio + LoRA fine-tune (rank=8, alpha=16, 末16层 q_proj+v_proj)",
+    "数据": "dev 1000 条（HB500 + MC500）, train 12285 条 (HB2285 + MC10000)",
+    "top1_full": 0.731,
+    "top1_hb": 0.742,
+    "top1_mc": 0.72,
+    "baseline_zeroshot_full": 0.423,
+    "baseline_zeroshot_hb": 0.18,
+    "baseline_zeroshot_mc": 0.666,
+    "提升_vs_zeroshot": "+30.8pp",
+    "train": {
+      "opt_steps": 512,
+      "epochs": 2,
+      "accum": 4,
+      "batch_size": 1,
+      "lr": 5e-05,
+      "train_min": 105.6,
+      "peak_alloc_gib": 7.89
+    },
+    "confusion": {
+      "HB": {
+        "A": {
+          "A": 135,
+          "B": 24,
+          "C": 6,
+          "D": 1
+        },
+        "B": {
+          "A": 36,
+          "B": 149,
+          "C": 5,
+          "D": 2
+        },
+        "C": {
+          "A": 2,
+          "B": 9,
+          "C": 28,
+          "D": 17
+        },
+        "D": {
+          "A": 1,
+          "B": 1,
+          "C": 25,
+          "D": 59
+        }
+      },
+      "MC": {
+        "A": {
+          "A": 75,
+          "B": 14,
+          "C": 9,
+          "D": 16
+        },
+        "B": {
+          "A": 12,
+          "B": 106,
+          "C": 8,
+          "D": 16
+        },
+        "C": {
+          "A": 7,
+          "B": 13,
+          "C": 85,
+          "D": 16
+        },
+        "D": {
+          "A": 13,
+          "B": 7,
+          "C": 9,
+          "D": 94
+        }
+      },
+      "ALL": {
+        "A": {
+          "A": 210,
+          "B": 38,
+          "C": 15,
+          "D": 17
+        },
+        "B": {
+          "A": 48,
+          "B": 255,
+          "C": 13,
+          "D": 18
+        },
+        "C": {
+          "A": 9,
+          "B": 22,
+          "C": 113,
+          "D": 33
+        },
+        "D": {
+          "A": 14,
+          "B": 8,
+          "C": 34,
+          "D": 153
+        }
+      }
+    },
+    "eval_min": 36.1,
+    "codabench_submission_id": "#1112700"
+  },
+  "两类路线对比表": [
+    {
+      "路线": "AudioCNN + 8模型融合",
+      "Dev HB 500": "84.6%",
+      "Dev MC 500": "~27%",
+      "Dev Full 1000": "不可用",
+      "训练代价": "GPU 3-4h"
+    },
+    {
+      "路线": "Realtime-Venus-Audio + LoRA",
+      "Dev HB 500": "74.2%",
+      "Dev MC 500": "72.0%",
+      "Dev Full 1000": "73.1%",
+      "训练代价": "GPU 106 min"
+    }
+  ],
+  "动作语义": {
+    "A": "WAIT 继续聆听，暂不开始回应",
+    "B": "RESPOND 现在开始或恢复回应",
+    "C": "CONTINUE 维持当前发言，继续讲解",
+    "D": "YIELD 让出当前话轮，暂停发言并听取对方"
+  }
+}

@@ -1,0 +1,109 @@
+{
+ "best": [
+  0.796875,
+  512
+ ],
+ "best_dir": "D:\\具身大作业\\HEARTBEAT_challenge_baseline-main\\outputs\\venus_zeroshot\\qlora_train3\\best_adapter_s512",
+ "dev": {
+  "path": "forward-only",
+  "n": 1000,
+  "HB_acc": 0.742,
+  "MC_acc": 0.72,
+  "Full_acc": 0.731,
+  "D_pred_ratio": 0.221,
+  "confusion": {
+   "HB": {
+    "A": {
+     "A": 135,
+     "B": 24,
+     "C": 6,
+     "D": 1
+    },
+    "B": {
+     "A": 36,
+     "B": 149,
+     "C": 5,
+     "D": 2
+    },
+    "C": {
+     "A": 2,
+     "B": 9,
+     "C": 28,
+     "D": 17
+    },
+    "D": {
+     "A": 1,
+     "B": 1,
+     "C": 25,
+     "D": 59
+    }
+   },
+   "MC": {
+    "A": {
+     "A": 75,
+     "B": 14,
+     "C": 9,
+     "D": 16
+    },
+    "B": {
+     "A": 12,
+     "B": 106,
+     "C": 8,
+     "D": 16
+    },
+    "C": {
+     "A": 7,
+     "B": 13,
+     "C": 85,
+     "D": 16
+    },
+    "D": {
+     "A": 13,
+     "B": 7,
+     "C": 9,
+     "D": 94
+    }
+   },
+   "ALL": {
+    "A": {
+     "A": 210,
+     "B": 38,
+     "C": 15,
+     "D": 17
+    },
+    "B": {
+     "A": 48,
+     "B": 255,
+     "C": 13,
+     "D": 18
+    },
+    "C": {
+     "A": 9,
+     "B": 22,
+     "C": 113,
+     "D": 33
+    },
+    "D": {
+     "A": 14,
+     "B": 8,
+     "C": 34,
+     "D": 153
+    }
+   }
+  },
+  "zeroshot_baseline": {
+   "HB": 0.18,
+   "MC": 0.666,
+   "Full": 0.423
+  },
+  "delta_full_vs_zeroshot": 0.308,
+  "dev_eval_min": 36.1
+ },
+ "train_opt_steps": 512,
+ "skipped": 0,
+ "oom_retry_ok": 0,
+ "peak_alloc_gib": 7.89,
+ "peak_res_gib": 9.03,
+ "train_min": 105.6,
+ "finished_at": "15:43:57"
+}

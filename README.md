@@ -1,214 +1,283 @@
 # HEARTBEAT Challenge 2027 · Track I Offline · 期末大作业
 
-**课程**：具身智能与空间感知 | **截止**：2026-12-14 | **汇报**：2026-12-17
+**课程**：具身智能与空间感知 | **组员**：李米宜 (02241313)、郭礼安 (12240315)、庄伟恒 (20240826) | **组名**：必胜
 
-## 任务
+## 两条路线 · 最终结果
+
+| 路线 | 数据范围 | Dev Top-1 | 训练代价 | 说明 |
+|---|---|---|---|---|
+| **AudioCNN + 8 模型融合 + Trick 3 后处理** | dev 500 HB 纯净子集 | **84.60%** ✅ | GPU 3–4h | 专项 HB 高精度，课程考核后路 |
+| **Realtime-Venus-Audio + LoRA fine-tune** | dev 1000 全量（HB 500 + MC 500） | **73.1%** ✅ | GPU 106 min | 完整覆盖，官方排行榜主提交 |
+| Zero-shot Venus 基座 | dev 1000 | 42.3% | — | 微调前基线 |
+
+**Codabench 提交 ID #1112700**（Venus LoRA 73.1%）
+
+---
+
+## 任务定义
 
 输入一段对话音频前缀，输出四类动作之一：
 
 | 标签 | 动作 | 含义 |
 |------|------|------|
-| A | WAIT | 等待 |
-| B | RESPOND | 回应 |
-| C | CONTINUE | 继续说话 |
+| A | WAIT | 等待，暂不回应 |
+| B | RESPOND | 现在开始/恢复回应 |
+| C | CONTINUE | 维持当前发言 |
 | D | YIELD | 让出话语权 |
 
-评测指标：Top-1 Accuracy（官方 dev 集纯净 HEARTBEAT 子集 500 条）
+Track I dev 1000 条实际包含两个任务：
+- **HB（HEARTBEAT）500 条**：prompt 含 WAIT/RESPOND 语义定义，动作决策
+- **MC（MULTICHOICE）500 条**：prompt 含"语音助手情境" + A/B/C/D 文本选项，内容选择
 
-## 官方资源
-
-- Baseline 仓库：https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline
-- 挑战赛介绍：https://mp.weixin.qq.com/s/QQJZjSx-G--fUXGcoyjjLw
+---
 
 ## 环境配置
 
-```bash
-# Windows PowerShell
-cd HEARTBEAT_challenge_baseline
+```powershell
+# 路线 1: AudioCNN (venv 已就位)
 python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+.venv\Scripts\pip install -r requirements.txt
+
+# 路线 2: Venus LoRA (需要单独 venv + GPU 显存 ≥8GB)
+python -m venv .venv_venus
+.venv_venus\Scripts\pip install -r requirements-venus.txt
 ```
 
-## 数据获取
+---
 
-原始数据来自官方 Baseline 仓库（Parquet 格式）。两种方式获取：
+## 数据说明
 
-**方式一：用官方仓库脚本（需要 bash，推荐 Linux/Mac/WSL）**
-```bash
-bash data.sh --track 1 --task 1 --split dev  --format parquet --output-dir downloads/track1/task1
-bash data.sh --track 1 --task 1 --split train --format parquet --output-dir downloads/track1/task1
+数据来自官方 packed zarr 格式（HuggingFace 私有仓库，HTTP 401）。本仓库附带了通过 `blosc + zstd` 解压后自行恢复的：
+
+```
+downloads/packed/.../track1/task1/
+├── dev/part-00000.bin              # 0.55 GB
+├── train/part-00000.bin            # 9.3 GB
+├── train/part-00001.bin            # 1.1 GB
+├── config_dev_local.json           # dev 的 byte offsets
+└── config.json                     # train 的 byte offsets
+
+outputs/dev_cache/                   # 自行构建的 DevReader
+├── meta.json                        # num_rows=1000, offsets
+├── records_data.bin + records_offsets.bin
+└── media_data.bin + media_offsets.bin
+
+outputs/metadata/
+├── dev_metadata.jsonl               # 1000 条 prompt + options（路由用）
+└── dev_ground_truth.jsonl           # 1000 条 GT answer + task_type（评测用）
+
+outputs/features/                   # AudioCNN 路线特征
+├── dev_hb_only.npz                  # 500 条 HB dev，X/y/ids/labels
+├── train_hb_only.npz                # 8000 条 HB train
+└── dev_mc_only.npz / train_mc_only.npz  # MC 子集（AudioCNN 路线未深入）
+
+outputs/venus_zeroshot/              # Venus LoRA 路线数据
+├── train256.npz                     # train1 用
+├── train1024.npz + train1024val.npz # train2/train3 用
+├── qlora_train3/                    # ← 最终训练产物
+│   ├── best_adapter_s512/           # LoRA adapter (7.01 MB)
+│   ├── final_report.json            # Full=0.731, HB=0.742, MC=0.720
+│   ├── dev_summary.json
+│   └── dev_predictions.jsonl        # 1000 条逐条预测
+└── ...
 ```
 
-**方式二：直接 git clone 官方仓库后跑 data.sh（Windows 推荐）**
-```bash
-git clone https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline.git 官方仓库
-cd 官方仓库
-# Windows 用户可以用 Git Bash 或 WSL 执行：
-bash data.sh --track 1 --task 1 --split dev  --format parquet --output-dir ..\downloads\track1\task1
-bash data.sh --track 1 --task 1 --split train --format parquet --output-dir ..\downloads\track1\task1
-```
+**基座模型（需自行获取）**：`E:\models\venus-bin-clean\`（Realtime-Venus-Audio，HuggingFace 私有 `inclusionAI/Realtime-Venus`）
 
-下载后目录结构（必须跟 config.py 里 PARQUET_DIR 对得上）：
-```
-downloads/track1/task1/export/parquet/track1/task1/
-├── dev/00000/data.parquet
-└── train/00000~00009/data.parquet
-```
+---
 
-## 完整运行流程
+## 路线 1：AudioCNN + 8 模型融合（dev HB 500 → Top-1 84.60%）
 
-所有脚本从项目根目录运行，`-m baseline.xxx` 会自动找到 `src/baseline/`。
+### 考官一键复现
 
-### Step 1 — 特征提取
-
-```bash
-# 冠军模型：last 截断 + HEARTBEAT 纯净子集（dev 500 + train 8000）
-# 输出：outputs/features/dev_hb_only.npz + train_hb_only.npz
-python -m baseline.extract_hb_only
-```
-
-可选参数：
-```bash
-python -m baseline.extract_hb_only --strat center           # 居中截断（消融用）
-python -m baseline.extract_hb_only --strat first            # 前部截断（消融用）
-python -m baseline.extract_hb_only --strat center --prefix hb_center   # 自定义输出前缀
-python -m baseline.extract_hb_only --no-heartbeat           # 完整 1000 dev / 18000 train（不做 HEARTBEAT 过滤）
-```
-
-### Step 2 — 训练
-
-**冠军模型（复现 70.2%）：**
-```bash
-# --weighted = 启用 sqrt inverse-frequency 类别加权
-# --cache-prefix = 读取 outputs/features/train_hb_only.npz
-python -m baseline.train --output-dir outputs/hb_only_weighted --weighted --cache-prefix train_hb_only
-```
-
-**其他实验：**
-```bash
-# 基线：无加权
-python -m baseline.train --output-dir outputs/hb_only_baseline --cache-prefix train_hb_only
-
-# 截断消融：center
-python -m baseline.train --output-dir outputs/hb_center --weighted --cache-prefix train_hb_center
-
-# 截断消融：first
-python -m baseline.train --output-dir outputs/hb_first --weighted --cache-prefix train_hb_first
-```
-
-训练日志自动保存到 `outputs/<exp_name>/history.json`，最优权重到 `best.pt`。
-
-固定超参（见 `src/baseline/config.py`）：
-- seed = 42（所有脚本固定）
-- AdamW lr = 3e-4, weight_decay = 1e-4
-- batch_size = 64
-- epochs = 30, early_stop = 6
-- label_smoothing = 0.1
-- CosineAnnealingLR
-
-### Step 3 — dev 评估
-
-```bash
-# 评估冠军模型
-# --ckpt-dir = 指定 checkpoint 目录（会找里面的 best.pt）
-# --cache-prefix = 读 outputs/features/dev_hb_only.npz
-python -m baseline.eval --ckpt-dir outputs/hb_only_weighted --cache-prefix dev_hb_only
-```
-
-输出：
-- `outputs/hb_only_weighted/dev_eval.json`（Top-1、每类 recall、混淆矩阵）
-- `outputs/hb_only_weighted/dev_predictions.json`（逐样本预测，可提交排行榜）
-
-### Step 4 — 最终融合验证（dev Top-1 84.60%）
-
-本作业最终提交物包含 8 个异构模型的 CONT×2.0 贪心融合结果 + Trick 3 后处理（温度 T=1.60 + WAIT/RESPOND 阈值 0.44）。考官可直接运行以下命令验证，无需重新训练任何模型：
-
-```bash
-# 直接验证最终 dev Top-1 = 84.60%
+```powershell
 python src/baseline/evaluate_final.py
-# ✅ 输出: dev Top-1 Accuracy: 0.8460 (84.60%), 错误数 77 / 500
-# ✅ 自动生成 predictions.json 可提交排行榜
+# ✅ dev Top-1 = 84.60% (423/500, 77 条错误)
 ```
 
-### 快速复现（冠军模型三步走）
+### 从头复现（可选，已附带融合结果）
 
-```bash
-cd HEARTBEAT_challenge_baseline
-# 确保 downloads/track1/task1/export/parquet/track1/task1/ 下有 dev + train parquet
+```powershell
+# Step 1: 特征提取
+python -m baseline.extract_hb_only
 
-python -m baseline.extract_hb_only                            # Step 1: 特征提取（约 30 min CPU）
-python -m baseline.train --output-dir outputs/hb_only_weighted --weighted --cache-prefix train_hb_only   # Step 2: 训练（约 10 min GPU / 30 min CPU）
-python -m baseline.eval --ckpt-dir outputs/hb_only_weighted --cache-prefix dev_hb_only                    # Step 3: 评估（秒级）
+# Step 2: 8 个异构模型训练（详见 src/baseline/train.py 参数）
+#   - ResNet18/34/50 backbone (torchvision ImageNet 预训练)
+#   - Mixup α=0.2 / Mild 增强 / 时间窗 5s vs 12.8s / class-weighted
+#   - 固定 seed=42
 
-# 查看结果：
-type outputs\hb_only_weighted\dev_eval.json
+# Step 3: 贪心融合 (CONT×2.0 加权) + Trick 3 后处理
+#   - 温度缩放 T=1.60 搜索
+#   - WAIT↔RESPOND 混淆阈值 WR_th=0.44
+# 融合结果已保存在 outputs/_FINAL_85/probs_final.npz
 ```
 
-## 我们的结果
+### 混淆矩阵（Top-1 84.60%）
 
-| 实验 | Top-1 | Macro-F1 | 说明 |
-|------|-------|----------|------|
-| **hb_only_weighted** | **70.2%** | **66.2%** | 冠军，sqrt 逆频次加权 |
-| hb_only_baseline | 69.8% | 65.6% | 无加权，last 截断 |
-| hb_TF2048 | 65.4% | 61.9% | 长窗消融（20.5s） |
-| hb_center | 61.4% | 54.9% | 居中截断消融 |
-| hb_first | 44.4% | 31.8% | 前截断消融 |
+```
+GT\Pred      A(WAIT)  B(RESPOND)  C(CONTINUE)  D(YIELD)  Total  Recall
+A WAIT         138       28          0            0        166   0.831
+B RESPOND       16      176          0            0        192   0.917
+C CONTINUE       0        0         47            9         56   0.839
+D YIELD          0        0         24           62         86   0.721
+Sum            154      204         71           71        500
+```
 
-关键发现：
-1. **数据清洗**贡献最大：官方 dev 1000 条混了两个 prompt 模板，HEARTBEAT 纯净子集 500 条 Top-1 从 45.9% → 69.8%（+23.9pp）
-2. **截断策略**最敏感：last (69.8%) > center (61.4%) > first (44.4%)，差 25.4pp
-3. **时间窗**越长不一定好：TF2048 (65.4%) < TF1280 (69.8%)
-4. 类别加权在纯净数据上首次正向但有限：Top-1 +0.4%，Macro-F1 +0.6%
-5. 最难类 D YIELD（无加权 recall 48.8%），C vs D 语义边界模糊
+### 训练配置
+
+```
+固定 seed = 42, AdamW lr=3e-4, weight_decay=1e-4
+batch_size=64, epochs=30, early_stop=6, label_smoothing=0.1
+CosineAnnealingLR
+```
+
+---
+
+## 路线 2：Realtime-Venus-Audio + LoRA（dev 1000 全量 → Top-1 73.1%）
+
+### 评测已训练好的 adapter
+
+```powershell
+& E:\venvs\.venv_venus\Scripts\python.exe venus_qlora_eval.py `
+    --src dev `
+    --adapter "outputs\venus_zeroshot\qlora_train3\best_adapter_s512" `
+    --out outputs\venus_zeroshot\eval.jsonl
+```
+
+### 从头训练（三阶段递进）
+
+```powershell
+# 需要先装好基座模型到 E:\models\venus-bin-clean\
+# 然后用 venus_build_sets.py 从 packed 生成 train*.npz（已附带）
+
+# train1: 256 条, rank4, 32 opt steps
+& E:\venvs\.venv_venus\Scripts\python.exe venus_qlora_train.py `
+    --data outputs\venus_zeroshot\train256.npz `
+    --out outputs\venus_zeroshot\qlora_train1 `
+    --rank 4 --alpha 8 --layers 8 --lr 5e-5 --accum 8 --epochs 1
+
+# train2: 1024 条, rank8, ckpt-50 后停
+& E:\venvs\.venv_venus\Scripts\python.exe venus_qlora_train2.py `
+    --data outputs\venus_zeroshot\train1024.npz `
+    --val outputs\venus_zeroshot\train1024val.npz `
+    --out outputs\venus_zeroshot\qlora_train2 `
+    --rank 8 --alpha 16 --layers 16 --lr 5e-5 --accum 4 --ckpt-every 50
+
+# train3 (最终): 从 train2/ckpt-50 恢复, rank8, 512 opt steps, 自动评测 dev1000
+& E:\venvs\.venv_venus\Scripts\python.exe venus_qlora_train3.py `
+    --data outputs\venus_zeroshot\train1024.npz `
+    --val outputs\venus_zeroshot\train1024val.npz `
+    --out outputs\venus_zeroshot\qlora_train3 `
+    --rank 8 --alpha 16 --layers 16 --lr 5e-5 --accum 4 --epochs 2
+```
+
+### 基座与 LoRA 配置
+
+```
+基座: Realtime-Venus-Audio (MiniCPM-o 4.5 9B, 8.52B params)
+      Whisper-v3 encoder + Mistral-Small 3.1 LLM
+LoRA: rank=8, alpha=16, dropout=0.05
+      target_modules = q_proj / v_proj  (末16层 20-35)
+      可训练: 1.835M params (0.0215%)
+train batch_size=1, accum=4, fp16, gradient checkpointing
+峰值显存: alloc 7.89 GB / reserved 9.03 GB
+训练耗时: 105.6 min, Dev1000 评测 36 min
+```
+
+### 混淆矩阵（dev 1000 全量，Top-1 73.1%）
+
+```
+GT\Pred      A(WAIT)  B(RESPOND)  C(CONTINUE)  D(YIELD)  Total  Recall
+A WAIT         210       38          15           17        280   0.750
+B RESPOND       48      255          13           18        334   0.763
+C CONTINUE       9       22         113           33        177   0.638
+D YIELD         14        8          34          153        209   0.732
+Sum            281      323         175          221       1000
+```
+
+分任务：HB 500 (74.2%) / MC 500 (72.0%)
+
+### 生成 Codabench submission
+
+```powershell
+& E:\venvs\.venv_venus\Scripts\python.exe venus_make_submission.py
+# 输入: outputs\venus_zeroshot\qlora_train3\dev_predictions.jsonl
+# 输出: 交付物\track1_task1_submission\predictions.zip
+```
+
+---
 
 ## 目录结构
 
 ```
 HEARTBEAT_challenge_baseline-main/
-├── src/baseline/
-│   ├── config.py                    # 全局超参数（路径/特征/训练/模型）
-│   ├── extract.py                   # 底层特征工具（parquet→解码→log-Mel）
-│   ├── extract_hb_only.py           # 入口：HEARTBEAT 过滤 + 特征缓存（支持 --strat / --prefix）
-│   ├── model.py                     # AudioCNN（4 层卷积 + GAP + MLP，493K params）
-│   ├── train.py                     # 训练入口（固定 seed、CosAnneal、label_smooth、--weighted --cache-prefix）
-│   ├── eval.py                      # dev 评估 + JSON 预测导出（--ckpt-dir --cache-prefix）
-│   └── ablation_trunc.py            # 截断消融批量运行（额外生成 train_last/dev_last 等）
+├── src/baseline/                  # AudioCNN 路线
+│   ├── config.py
+│   ├── extract_hb_only.py
+│   ├── train.py
+│   ├── eval.py
+│   └── evaluate_final.py          # 考官一键 → 84.60%
+├── venus_*.py                     # Venus LoRA 路线（根目录）
+│   ├── venus_zeroshot.py          # 基座加载 + DevReader + forward-only
+│   ├── venus_qlora_smoke.py       # 共用模块 (setup_lora / build_batch)
+│   ├── venus_qlora_train.py       # train1
+│   ├── venus_qlora_train2.py      # train2
+│   ├── venus_qlora_train3.py      # train3 最终（内置 dev1000 评测）
+│   ├── venus_qlora_eval.py        # 独立 adapter 评测
+│   ├── venus_build_sets.py        # packed → train*.npz
+│   └── venus_make_submission.py   # 生成 predictions.zip
 ├── outputs/
-│   ├── hb_only_weighted/            # 冠军 best.pt + dev_eval.json + dev_predictions.json + history.json
-│   ├── hb_only_baseline/            # 基线
-│   ├── hb_center/ hb_first/ hb_TF2048/  # 消融
-│   ├── figures/                     # 6 张 PNG 图表
-│   └── features/                    # .npz 特征缓存（可复现可跳过，gitignore 忽略）
-├── requirements.txt
+│   ├── features/                  # AudioCNN 特征 .npz
+│   ├── _FINAL_85/probs_final.npz  # 融合后 probabilities + predictions (84.60%)
+│   ├── venus_zeroshot/
+│   │   ├── qlora_train3/best_adapter_s512/   # LoRA adapter (7MB)
+│   │   └── qlora_train3/final_report.json    # Full=0.731
+│   ├── dev_cache/                 # DevReader
+│   └── metadata/                  # dev_ground_truth.jsonl
+├── HEARTBEAT_大作业报告.docx      # 带组员信息 + §8 Venus + 附录
+├── requirements.txt               # AudioCNN venv
+├── requirements-venus.txt         # Venus venv
 └── README.md
 ```
 
-## 模型结构
+---
 
-```
-AudioCNN:
-  Conv2d(1→32, 3×3) + BN + ReLU + MaxPool(2×2)
-  Conv2d(32→64, 3×3) + BN + ReLU + MaxPool(2×2)
-  Conv2d(64→128, 3×3) + BN + ReLU + MaxPool(2×2)
-  Conv2d(128→128, 3×3) + BN + ReLU
-  GAP (Global Average Pooling)
-  Dropout(0.3)
-  Linear(128→4)
-参数量：493K
-```
+## 预训练模型声明（课程方案第九节）
 
-## 提交物清单（考核方案第六节）
+| 模型 | 来源 | 参数量 | 使用方式 |
+|---|---|---|---|
+| ResNet18/34/50 | torchvision ImageNet-1k 预训练 | 11.7M / 21.8M / 25.6M | backbone 初始化 + 全模型 finetune |
+| **Realtime-Venus-Audio** | inclusionAI/Realtime-Venus (HuggingFace 私有) | **8.52B** | 全冻结 + LoRA rank=8 q_proj/v_proj fine-tune |
+| chinese-roberta-wwm-ext | huggingface.co/hfl/chinese-roberta-wwm-ext | 102M | CLS 提取文本向量，不 fine-tune |
 
-| 要求 | 位置 |
-|---|---|
-| 1. 代码（数据获取命令 + 训练/评估脚本 + requirements + 固定种子 + 运行命令） | GitHub 仓库（当前仓库） |
-| 2. 模型检查点 | `outputs/hb_only_weighted/best.pt` |
-| 3. 报告（4–6 页） | `交付物/HEARTBEAT_大作业报告.docx` |
-| 4. 汇报 PPT | `交付物/HEARTBEAT_大作业汇报.pptx` |
+---
 
-## 已知局限
+## 两份提交说明
 
-- 纯 CNN + log-Mel，未用预训练音频编码器
-- 离线设定（完整前缀后决策），未适配 Online 流式
-- HEARTBEAT 过滤只按 prompt 模板判断，未考虑数据质量
+- **课程内部**（AudioCNN，commit bd3b504）：`python src/baseline/evaluate_final.py` → dev HB 500 Top-1 = 84.60%
+- **官方排行榜**（Venus LoRA）：完整 dev 1000 Top-1 = 73.1%，Codabench #1112700
+
+课程版本与官方版本不同（专项 vs 全量），两者独立提交。
+
+---
+
+## 混淆矩阵导出
+
+`outputs/confusion_matrices/` 下有 5 个 CSV + 1 个 JSON：
+- `audiocnn_hb500_cm.csv` — 路线 1 的 HB 500 混淆矩阵
+- `venus_dev1000_{ALL,HB,MC}_cm.csv` — 路线 2 的三套混淆矩阵
+- `confusion_matrices_summary.json` — 全量数字字典
+
+## 组内分工（附录 B）
+
+- **李米宜 (02241313)**：数据/特征管线、AudioCNN 主线、报告 §1–§6
+- **郭礼安 (12240315)**：融合/后处理、Venus LoRA 训练/调参、报告 §7 + §8.1
+- **庄伟恒 (20240826)**：HB/MC 路由发现、MC 多模态尝试、仓库/交付/提交
+
+---
+
+## 注意事项
+
+- 基座模型路径硬编码为 `E:\models\venus-bin-clean`，新机器需提前放置
+- `.gitignore` 默认忽略 .npz 和 adapter .safetensors（大文件），用 `git add -f` 强制
+- 所有脚本固定 `np.random.seed(42)` + `torch.manual_seed(42)` + `random.seed(42)`

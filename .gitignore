@@ -63,3 +63,6 @@ _official/
 data.py
 download_data.py
 eval_full_dev.py
+
+# dev_cache media blob too large for GitHub (562MB)
+outputs/dev_cache/media_data.bin

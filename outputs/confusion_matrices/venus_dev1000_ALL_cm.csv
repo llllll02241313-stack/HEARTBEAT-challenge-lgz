@@ -1,0 +1,7 @@
+"Realtime-Venus-Audio LoRA dev 1000 条 [ALL], Top-1 = 0.7310 (best step=512, adapter=r8/alpha16/layers20-35 q_proj+v_proj)"
+,Pred_A(WAIT),Pred_B(RESPOND),Pred_C(CONTINUE),Pred_D(YIELD),Total,Recall
+A,WAIT 等待,210,38,15,17,280,0.750
+B,RESPOND 回应,48,255,13,18,334,0.763
+C,CONTINUE 继续,9,22,113,33,177,0.638
+D,YIELD 让出,14,8,34,153,209,0.732
+Sum,,281,323,175,221,1000,

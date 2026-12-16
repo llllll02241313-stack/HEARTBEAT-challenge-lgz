@@ -1,0 +1,37 @@
+# Venus Task1 QLoRA 三级配置 (仅准备, 未启动训练)
+# 统一项: NF4 double quant / 冻结 apm+resampler+audio_projection / bs1 / GC / use_cache=False / paged_adamw_8bit
+# 数据: 仅官方 Train 分区 (HB 8000 + MC 10000), Dev 只做验证与选型
+common:
+  quant: nf4_double
+  skip_modules: [apm, resampler, audio_projection_layer]
+  batch_size: 1
+  grad_accum: 8
+  gradient_checkpointing: true
+  use_cache: false
+  optimizer: paged_adamw_8bit
+  lr: 1.0e-4            # QLoRA 常用起点 (官方全精度 LoRA 用 1e-5)
+  epochs: 1
+  lm_head_tail_keep: true   # 任务二: 只对尾部监督位置算 logits
+  frozen_prefix_nograd: true # 任务三: 冻结前缀 no_grad+detach
+  train_data: official_train_only
+
+config_A:   # 极轻: 显存最省, 容量最小
+  rank: 4
+  alpha: 8
+  target_modules: [q_proj, v_proj]
+  layers: last_8         # llm.model.layers.28..35
+  est_trainable_params: "~0.4M"
+
+config_B:   # 均衡推荐
+  rank: 8
+  alpha: 16
+  target_modules: [q_proj, v_proj]
+  layers: last_16        # llm.model.layers.20..35
+  est_trainable_params: "~3.4M"
+
+config_C:   # 对齐官方 task1.yaml (rank16/alpha32/36层 q,v)
+  rank: 16
+  alpha: 32
+  target_modules: [q_proj, v_proj]
+  layers: all            # 全部 36 层
+  est_trainable_params: "~13.5M"
